@@ -1,0 +1,6 @@
+{
+  "name": "OmniBridge Sync",
+  "description": "Client-developer real-time communication hub connected to the OmniBridge Sync software requirement engineering ecosystem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

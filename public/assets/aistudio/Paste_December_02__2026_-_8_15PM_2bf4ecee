@@ -1,0 +1,1234 @@
+# OMNIBRIDGE SYNC — AI-POWERED LIVE MEETING AND REQUIREMENT INTELLIGENCE MOBILE APPLICATION
+
+## ROLE
+
+Act as a Senior React Native Developer, Full-Stack Software Architect, WebRTC Engineer, AI/ML Engineer, and Professional UI/UX Designer.
+
+Your task is to design and develop a complete, professional, functional Android application named:
+
+**OmniBridge Sync**
+
+Tagline:
+
+"Better Conversations. Clearer Requirements."
+
+This is not a basic messaging application.
+
+I want a complete live client–developer communication and meeting system where clients and developers can create or join meetings through a generated invitation link, communicate through live video calls, record meeting conversations with appropriate consent, convert spoken conversations into text, and display identified software requirements to the developer.
+
+The main objective is to transform natural client–developer conversations into structured and understandable software requirements.
+
+The application must be developed using React Native with JavaScript and JSX.
+
+---
+
+# 1. STRICT TECHNOLOGY REQUIREMENTS
+
+These requirements are mandatory.
+
+### Programming Language
+
+- React Native.
+- JavaScript only.
+- JSX syntax.
+- Expo where compatible.
+- Use `.js` and `.jsx` files only.
+
+**STRICTLY PROHIBITED:**
+
+- TypeScript.
+- `.ts` files.
+- `.tsx` files.
+- TypeScript interfaces.
+- Type annotations.
+- TypeScript-based components.
+- TypeScript configuration.
+
+Never generate TypeScript code.
+
+### Recommended Technologies
+
+| Technology | Purpose |
+|---|---|
+| React Native | Android mobile application |
+| JavaScript + JSX | Application development |
+| Expo | Development workflow |
+| React Navigation | Screen navigation |
+| WebRTC | Live audio/video communication |
+| react-native-webrtc | React Native WebRTC integration |
+| Socket.IO | Real-time signaling and communication events |
+| Node.js + Express or Python + FastAPI | Backend services |
+| Faster-Whisper / Whisper | Speech-to-text |
+| Python | AI requirement processing |
+| Scikit-learn / trained ML models | Requirement classification |
+| Ollama + compatible local LLM | Optional question generation and requirement rewriting |
+| PostgreSQL / SQLite | Structured application data |
+| Firebase Cloud Messaging or Expo Notifications | Meeting and message notifications |
+
+Choose compatible versions and explain any native configuration requirements.
+
+Important: If using react-native-webrtc, configure an Expo Development Build or appropriate native Android project. Do not assume that WebRTC will work inside Expo Go.
+
+---
+
+# 2. COMPLETE APPLICATION CONCEPT
+
+The application should support the following end-to-end workflow:
+
+1. Client registers or logs in.
+2. Developer registers or logs in.
+3. Developer creates a new project meeting.
+4. System generates a unique meeting invitation link.
+5. Developer shares that link with the client.
+6. Client opens the link and joins the meeting.
+7. Client and developer communicate through a live video call.
+8. The meeting audio is processed for speech-to-text.
+9. Spoken conversation is converted into textual transcript.
+10. Transcript is displayed in real time.
+11. Requirement Intelligence Engine analyzes the conversation.
+12. Functional and Non-Functional Requirement candidates are identified.
+13. Ambiguous or incomplete requirements are flagged.
+14. Developer can view identified requirements during or after the meeting.
+15. The system generates a meeting summary and requirement report.
+16. Meeting transcript and requirements are saved against the project.
+
+This entire workflow must be designed as one connected system.
+
+Do not develop disconnected demo screens.
+
+---
+
+# 3. SPLASH SCREEN
+
+Create a beautiful professional splash screen.
+
+Design requirements:
+
+- OmniBridge Sync logo.
+- Infinity-inspired or connected-bridge-inspired logo.
+- Blue, indigo, and violet gradient background.
+- Application name.
+- Tagline: "Better Conversations. Clearer Requirements."
+- Smooth logo entrance animation.
+- Elegant loading indicator.
+
+Navigation:
+
+Splash → Onboarding → Authentication.
+
+For returning authenticated users, navigate to the main dashboard.
+
+---
+
+# 4. ONBOARDING SCREENS
+
+Create three professional onboarding screens.
+
+### Screen 1: Connect Without Boundaries
+
+Description:
+
+"Connect with clients and developers through live online meetings."
+
+### Screen 2: Real-Time Conversations
+
+Description:
+
+"Discuss software requirements through live video meetings and instant conversation transcription."
+
+### Screen 3: Turn Conversations into Requirements
+
+Description:
+
+"Transform spoken discussions into structured software requirements with intelligent analysis."
+
+Buttons:
+
+- Skip
+- Next
+- Get Started
+
+Use beautiful illustrations, attractive typography, and page indicators.
+
+---
+
+# 5. AUTHENTICATION SYSTEM
+
+Create Login and Signup screens.
+
+### Signup Fields
+
+- Full Name
+- Email
+- Password
+- Confirm Password
+- Role: Client or Developer
+
+### Login Fields
+
+- Email
+- Password
+- Forgot Password
+- Login button
+
+Requirements:
+
+- Proper form validation.
+- Password visibility control.
+- Loading state.
+- Error and success messages.
+- Secure authentication through the configured backend.
+- Persistent login session where appropriate.
+
+Users must be assigned appropriate roles.
+
+Client and Developer must have different permissions.
+
+Do not implement fake production authentication.
+
+If backend credentials are unavailable, provide a clearly labeled demo mode.
+
+---
+
+# 6. MAIN DASHBOARD
+
+Create a beautiful and professional dashboard.
+
+Header:
+
+- Greeting with user's name.
+- Profile image.
+- Notification icon.
+- Application branding.
+
+Dashboard cards:
+
+- Total Projects.
+- Total Meetings.
+- Upcoming Meetings.
+- Completed Meetings.
+
+Quick Actions:
+
+- Create New Meeting.
+- Join Meeting.
+- View Projects.
+- Meeting History.
+
+Recent Meetings:
+
+Display:
+
+- Meeting title.
+- Project name.
+- Meeting date.
+- Meeting status.
+- Participants.
+- Join button when applicable.
+
+For clients, show meetings assigned or shared with them.
+
+For developers, show meetings they created or manage.
+
+Use actual backend data when available.
+
+---
+
+# 7. PROJECT MANAGEMENT
+
+Create a project section.
+
+Users should be able to see authorized projects.
+
+Project details:
+
+- Project Name.
+- Project Description.
+- Client.
+- Assigned Developer.
+- Project Status.
+- Meeting History.
+- Related Requirements.
+
+Developer can create a project and associate client participants.
+
+Client can view the projects to which they have been assigned.
+
+Every meeting must be linked to a project wherever applicable.
+
+---
+
+# 8. CREATE MEETING MODULE
+
+This is one of the most important features.
+
+Create a beautiful Create Meeting screen.
+
+Fields:
+
+- Meeting Title.
+- Select Project.
+- Client Email or Participant.
+- Meeting Description.
+- Meeting Date.
+- Meeting Time.
+
+Buttons:
+
+- Create Meeting.
+- Schedule Meeting.
+
+After creating a meeting:
+
+The backend must generate:
+
+- Unique Meeting ID.
+- Secure invitation token.
+- Meeting joining URL.
+- Meeting status.
+- Meeting creation timestamp.
+
+Example:
+
+Meeting ID: OMB-2026-001
+
+Invitation link:
+
+https://your-domain.com/meeting/secure-invitation-token
+
+This is an illustrative URL format. Generate real links from the configured backend domain.
+
+Display:
+
+- Meeting link.
+- Copy Link button.
+- Share Invitation button.
+- Meeting details.
+
+The generated link must be shareable through supported Android sharing options.
+
+Important:
+
+Do not generate a random-looking URL only on the frontend and claim it is a working meeting link.
+
+The backend must validate meeting IDs, invitation tokens, access permissions, and meeting status.
+
+---
+
+# 9. JOIN MEETING MODULE
+
+Create a Join Meeting screen.
+
+The client should be able to join a meeting through:
+
+1. Opening a valid invitation link.
+2. Entering a meeting ID manually.
+3. Selecting an upcoming assigned meeting.
+
+When an invitation link is opened:
+
+- Validate the meeting token.
+- Identify the meeting.
+- Check participant authorization.
+- Show the meeting information.
+- Ask for microphone and camera permissions.
+- Display a pre-join screen.
+
+Pre-Join Screen:
+
+- Camera preview.
+- Microphone on/off.
+- Camera on/off.
+- Participant name.
+- Meeting title.
+- Join Meeting button.
+
+If permission is denied, show a clear explanation and recovery option.
+
+Do not allow unauthorized participants to join private meetings.
+
+---
+
+# 10. LIVE VIDEO CALL MODULE
+
+This is the central communication feature.
+
+Implement a real-time audio/video meeting interface using WebRTC.
+
+### Meeting Interface
+
+Create a beautiful full-screen meeting interface.
+
+Display:
+
+- Remote participant video.
+- Local camera preview.
+- Participant names.
+- Connection status.
+- Meeting duration.
+- Microphone controls.
+- Camera controls.
+
+Bottom meeting controls:
+
+1. Microphone On/Off.
+2. Camera On/Off.
+3. Switch Camera.
+4. Speaker/Audio Output.
+5. Open Chat.
+6. Leave Meeting.
+
+Additional options:
+
+- Full-screen video.
+- Reconnect handling.
+- Network connection status.
+- Participant joined/left notifications.
+
+### WebRTC Architecture
+
+Use:
+
+- WebRTC for real-time audio/video streams.
+- Socket.IO or another signaling mechanism for exchanging session information.
+- STUN servers for NAT discovery.
+- TURN servers for connections that require media relay.
+
+Backend responsibilities:
+
+- Create meeting rooms.
+- Authenticate participants.
+- Manage room membership.
+- Exchange WebRTC signaling messages.
+- Manage connection events.
+- Handle participant disconnections.
+
+Use a suitable TURN provider or self-hosted TURN server for production reliability.
+
+Do not claim that WebRTC video calls work without actual signaling and network configuration.
+
+---
+
+# 11. LIVE MEETING TRANSCRIPTION MODULE
+
+This is a core OmniBridge Sync feature.
+
+During the video meeting, the system should capture authorized meeting audio and convert spoken conversations into text.
+
+The developer must be able to see the conversation as textual transcript.
+
+### Expected Workflow
+
+Client speaks:
+
+"I want a website where customers can book appointments."
+
+System transcribes:
+
+Client:
+"I want a website where customers can book appointments."
+
+Developer speaks:
+
+"Should customers select an available time slot?"
+
+System transcribes:
+
+Developer:
+"Should customers select an available time slot?"
+
+Client responds:
+
+"Yes, they should select from available slots."
+
+System transcribes:
+
+Client:
+"Yes, they should select from available slots."
+
+All transcript entries should include:
+
+- Speaker identification.
+- Text.
+- Timestamp.
+- Meeting ID.
+- Transcript status.
+
+### Transcription Requirements
+
+- Support English speech initially.
+- Process audio in manageable chunks.
+- Convert audio into text.
+- Display partial transcription where supported.
+- Display finalized transcription.
+- Preserve conversation order.
+- Identify Client and Developer speakers.
+- Handle transcription errors.
+- Handle network interruption.
+- Avoid duplicate transcript segments.
+
+### Suggested Technologies
+
+- Faster-Whisper.
+- Whisper.
+- Python audio-processing services.
+- WebSocket for streaming transcript updates.
+- Backend transcript storage.
+
+Important:
+
+Speech recognition and speaker identification are separate tasks.
+
+If the transcription service does not provide speaker labels, implement speaker attribution through meeting participant audio streams or a suitable diarization mechanism.
+
+Do not simply assume that every transcript segment belongs to the client.
+
+---
+
+# 12. LIVE TRANSCRIPT SCREEN
+
+The developer should be able to see the live textual conversation while the video meeting is running.
+
+Create a modern meeting interface with two main areas.
+
+### Main Area
+
+- Live video call.
+- Local participant video.
+- Remote participant video.
+- Meeting controls.
+
+### Transcript Area
+
+Display a live conversation panel.
+
+Example:
+
+LIVE TRANSCRIPT
+
+09:30:12 — Client
+
+"I want a website where customers can book appointments."
+
+09:30:24 — Developer
+
+"Should customers select an available time slot?"
+
+09:30:38 — Client
+
+"Yes, customers should select from available slots."
+
+09:30:52 — Client
+
+"Customers should also receive a confirmation email."
+
+New transcript segments should appear automatically without refreshing the entire screen.
+
+Allow the developer to:
+
+- Scroll through transcript history.
+- Search transcript text.
+- Copy transcript text.
+- View speaker labels.
+- View timestamps.
+- See whether a transcript segment is partial or finalized.
+
+On smaller Android screens, provide a switchable layout or bottom-sheet transcript panel so the video controls remain accessible.
+
+---
+
+# 13. REQUIREMENT INTELLIGENCE ENGINE
+
+This is the core AI component of OmniBridge Sync.
+
+The system must process the transcript and identify candidate software requirements.
+
+The processing pipeline should be:
+
+Live Audio
+    ↓
+Speech-to-Text
+    ↓
+Textual Transcript
+    ↓
+Transcript Preprocessing
+    ↓
+Requirement Identification
+    ↓
+Requirement Extraction
+    ↓
+Ambiguity Detection
+    ↓
+FR/NFR Classification
+    ↓
+Structured Requirement Output
+    ↓
+Developer Review
+
+### A. Requirement Identification
+
+Identify whether a conversational statement contains a software requirement.
+
+Example:
+
+Client:
+"I want customers to book appointments online."
+
+Output:
+
+Requirement-related statement: Yes.
+
+### B. Requirement Extraction
+
+Extract meaningful requirement statements.
+
+Example:
+
+"Customers should be able to book appointments online."
+
+### C. Ambiguity Detection
+
+Example:
+
+Client:
+"The website should be fast."
+
+Output:
+
+- Ambiguity detected.
+- Issue: Vague performance expectation.
+- Missing information: Acceptable response time and expected user load.
+- Status: Needs clarification.
+
+### D. FR/NFR Classification
+
+Example:
+
+"The system should send a confirmation email."
+
+Classification: Functional Requirement.
+
+"The website should load within an agreed response-time target."
+
+Classification: Non-Functional Requirement.
+
+### E. Requirement Status
+
+Each identified requirement should have a status:
+
+- New.
+- Needs Clarification.
+- Under Review.
+- Confirmed.
+- Rejected.
+
+Do not automatically mark AI-generated requirements as approved.
+
+The developer must be able to review and approve them.
+
+---
+
+# 14. LIVE REQUIREMENTS PANEL
+
+During the meeting, show identified requirement candidates in a separate panel.
+
+Example:
+
+LIVE IDENTIFIED REQUIREMENTS
+
+FR-001
+Customers should be able to book appointments online.
+
+Type: Functional Requirement
+
+Status: New
+
+Source: Client transcript at 09:30:12.
+
+---
+
+NFR-001
+The website should provide fast responses.
+
+Type: Non-Functional Requirement
+
+Status: Needs Clarification
+
+Issue: Response-time target is missing.
+
+Source: Client transcript at 09:31:05.
+
+Requirements should update when new transcript segments are processed.
+
+Display a notification when a new candidate requirement is identified.
+
+Allow the developer to:
+
+- Open requirement details.
+- Edit requirement text.
+- Approve requirement.
+- Reject requirement.
+- Mark for clarification.
+- View original transcript source.
+
+The system must maintain a link between every requirement and its original transcript segments.
+
+---
+
+# 15. AI INTERVIEW CHATBOT / COUNTER-QUESTION MODULE
+
+The system should support intelligent follow-up questions during requirement gathering.
+
+Example:
+
+Client:
+
+"I want customers to book appointments."
+
+AI Interview Agent:
+
+"Should customers select from available appointment time slots?"
+
+Client:
+
+"Yes."
+
+AI Interview Agent:
+
+"Should customers receive booking confirmation through email, SMS, or both?"
+
+The system should:
+
+1. Analyze the extracted requirement.
+2. Detect missing information.
+3. Identify what needs clarification.
+4. Generate a relevant follow-up question.
+5. Display the question to the developer.
+6. Allow the developer to ask the client.
+7. Store the client's answer.
+8. Update the corresponding requirement.
+
+For the first implementation, the agent may suggest questions to the developer rather than automatically speaking to the client.
+
+Do not ask repeated or irrelevant questions.
+
+Use the conversation context and previous answers when generating questions.
+
+---
+
+# 16. MEETING RECORDING MODULE
+
+Implement a meeting recording feature with explicit participant consent.
+
+Before recording:
+
+- Show a recording consent notice.
+- Inform participants that audio/video or audio transcription may be recorded, according to the configured recording policy.
+- Obtain the required consent.
+- Display a visible recording indicator.
+- Allow recording to stop according to meeting permissions.
+
+Recording controls:
+
+- Start Recording.
+- Stop Recording.
+- Recording Status.
+- Recording Duration.
+
+### Recording Architecture
+
+The backend or an authorized media-recording service should manage recording storage.
+
+For a reliable implementation, prefer server-side recording or a dedicated recording service where supported.
+
+If using local recording, clearly explain the limitations and how separate participant audio streams are handled.
+
+Store:
+
+- Meeting ID.
+- Recording metadata.
+- Recording start/end time.
+- Recording consent status.
+- Recording file reference.
+- Recording processing status.
+
+Apply appropriate access control and retention policies.
+
+Do not record participants secretly.
+
+Do not claim that a recording is saved unless the backend confirms successful storage.
+
+---
+
+# 17. MEETING SUMMARY MODULE
+
+After the meeting ends, generate a meeting summary.
+
+Example:
+
+Meeting: Appointment Booking Website
+
+Summary:
+
+The client requested an appointment booking website where customers can select available time slots and receive booking confirmation emails.
+
+Confirmed Requirements:
+
+1. Customers can book appointments online.
+2. Customers can select available time slots.
+3. Customers receive confirmation emails.
+
+Unresolved Requirements:
+
+1. Performance response-time target.
+2. Appointment cancellation policy.
+
+Use the transcript as the source of truth.
+
+Allow the developer to review and edit the summary.
+
+---
+
+# 18. PROJECT TRACKING MODULE
+
+Provide a project tracking section.
+
+Display:
+
+- Total Requirements.
+- Confirmed Requirements.
+- Pending Requirements.
+- Requirements Needing Clarification.
+- Completed Tasks.
+- Pending Tasks.
+- Project Status.
+
+Example:
+
+Project: Appointment Booking System
+
+Total Requirements: 15
+
+Confirmed: 9
+
+Needs Clarification: 4
+
+Under Review: 2
+
+Use visual progress indicators and attractive dashboard cards.
+
+The tracking data must come from actual project records.
+
+---
+
+# 19. MEETING HISTORY
+
+Create a meeting history screen.
+
+Display:
+
+- Meeting Title.
+- Project Name.
+- Participants.
+- Meeting Date.
+- Meeting Duration.
+- Recording Status.
+- Transcript Availability.
+- Meeting Status.
+
+Allow authorized users to open previous meeting details.
+
+Previous meetings should provide access to:
+
+- Transcript.
+- Approved requirements.
+- Meeting summary.
+- Recording reference, if available.
+
+Do not expose private recordings or transcripts to unauthorized users.
+
+---
+
+# 20. NOTIFICATIONS
+
+Implement notifications for:
+
+- Meeting invitation received.
+- Meeting starting soon.
+- Participant joined.
+- New transcript available.
+- New requirement identified.
+- Requirement needs clarification.
+- Meeting completed.
+- Meeting summary generated.
+
+Use backend-driven notifications where available.
+
+---
+
+# 21. USER PROFILE AND SETTINGS
+
+Create professional profile and settings screens.
+
+Include:
+
+- Profile Picture.
+- Full Name.
+- Email.
+- Role.
+- Edit Profile.
+- Notification Settings.
+- Privacy Settings.
+- Recording Consent Information.
+- Help and Support.
+- Logout.
+
+---
+
+# 22. COMPLETE APPLICATION NAVIGATION
+
+Recommended navigation:
+
+Splash Screen
+    ↓
+Onboarding
+    ↓
+Login / Signup
+    ↓
+Main Dashboard
+
+Main Dashboard:
+    ├── Projects
+    ├── Create Meeting
+    ├── Join Meeting
+    ├── Upcoming Meetings
+    ├── Meeting History
+    ├── Notifications
+    └── Profile
+
+Meeting Workflow:
+    ↓
+Pre-Join Screen
+    ↓
+Live Video Meeting
+    ├── Video Call
+    ├── Live Transcript
+    ├── Live Requirements
+    ├── Suggested Questions
+    └── Recording Controls
+    ↓
+End Meeting
+    ↓
+Meeting Summary
+    ↓
+Requirement Review
+    ↓
+Project Tracking
+
+All navigation must be functional.
+
+---
+
+# 23. BACKEND ARCHITECTURE
+
+Do not build the application as frontend-only mock screens.
+
+Create a backend architecture that supports real communication and AI processing.
+
+Suggested architecture:
+
+React Native Android Application
+        |
+        | HTTPS / WebSocket
+        |
+        ▼
+Backend API Layer
+        |
+        ├── Authentication Service
+        |
+        ├── Project Service
+        |
+        ├── Meeting Management Service
+        |
+        ├── WebRTC Signaling Service
+        |
+        ├── Recording Service
+        |
+        ├── Transcription Service
+        |
+        ├── Requirement Intelligence Service
+        |
+        ├── Interview Agent Service
+        |
+        └── Notification Service
+                |
+                ▼
+           Database Layer
+
+Suggested backend technologies:
+
+- Python + FastAPI for AI and requirement processing.
+- Node.js + Socket.IO for WebRTC signaling, if preferred.
+- PostgreSQL for project, meeting, transcript, and requirement records.
+- WebSocket for real-time transcript updates.
+- WebRTC for audio/video communication.
+- Faster-Whisper for speech recognition.
+- Scikit-learn for trained requirement classifiers.
+- Ollama with a compatible local LLM for optional text generation.
+
+You may use one backend framework or separate services, but keep the architecture understandable and maintainable.
+
+Do not introduce microservices unnecessarily.
+
+---
+
+# 24. DATA MODEL
+
+Create suitable database entities.
+
+Suggested tables:
+
+1. users
+2. projects
+3. project_members
+4. meetings
+5. meeting_participants
+6. meeting_invitations
+7. meeting_recordings
+8. transcript_segments
+9. requirements
+10. requirement_sources
+11. clarification_questions
+12. clarification_answers
+13. meeting_summaries
+14. notifications
+
+Each transcript segment should contain:
+
+- segment_id
+- meeting_id
+- speaker_id
+- speaker_role
+- transcript_text
+- start_timestamp
+- end_timestamp
+- transcription_status
+
+Each requirement should contain:
+
+- requirement_id
+- project_id
+- meeting_id
+- requirement_text
+- requirement_type
+- ambiguity_status
+- approval_status
+- confidence_score, if available
+- source_transcript_segment_ids
+
+Use appropriate relationships and authorization checks.
+
+---
+
+# 25. SECURITY AND PRIVACY
+
+This is a communication and meeting application, so privacy is important.
+
+Implement:
+
+- Secure authentication.
+- Role-based access.
+- Meeting invitation validation.
+- Private meeting access.
+- Secure transport using HTTPS/WSS.
+- Recording consent.
+- Restricted transcript access.
+- Restricted recording access.
+- Secure file storage.
+- Error handling.
+- Meeting expiry or access revocation where appropriate.
+
+Never expose passwords, private API keys, or secret tokens in the mobile application source code.
+
+---
+
+# 26. PROFESSIONAL UI/UX DESIGN
+
+Create a premium modern UI.
+
+Suggested color palette:
+
+- Primary: #4F46E5
+- Secondary: #6366F1
+- Accent: #8B5CF6
+- Background: #F8FAFC
+- Surface: #FFFFFF
+- Text: #172033
+- Secondary Text: #64748B
+
+Design requirements:
+
+- Beautiful cards.
+- Rounded corners.
+- Modern typography.
+- Consistent spacing.
+- Professional icons.
+- Subtle animations.
+- Beautiful empty states.
+- Attractive loading indicators.
+- Responsive Android layouts.
+
+The live meeting screen must prioritize the video call while keeping transcript and requirements accessible.
+
+Use an intuitive layout that does not overcrowd the screen.
+
+---
+
+# 27. PROJECT STRUCTURE
+
+Create a clean project structure using JavaScript and JSX.
+
+Suggested structure:
+
+OmniBridgeSync/
+│
+├── assets/
+│   ├── images/
+│   ├── icons/
+│   └── fonts/
+│
+├── src/
+│   ├── components/
+│   │   ├── CustomButton.js
+│   │   ├── CustomInput.js
+│   │   ├── MeetingCard.js
+│   │   ├── ChatBubble.js
+│   │   ├── TranscriptSegment.js
+│   │   ├── RequirementCard.js
+│   │   ├── VideoControls.js
+│   │   └── LoadingIndicator.js
+│   │
+│   ├── constants/
+│   │   ├── Colors.js
+│   │   └── Config.js
+│   │
+│   ├── navigation/
+│   │   ├── AppNavigator.js
+│   │   ├── AuthNavigator.js
+│   │   └── MainTabNavigator.js
+│   │
+│   ├── screens/
+│   │   ├── splash/
+│   │   ├── onboarding/
+│   │   ├── auth/
+│   │   ├── home/
+│   │   ├── projects/
+│   │   ├── meetings/
+│   │   ├── videoCall/
+│   │   ├── transcript/
+│   │   ├── requirements/
+│   │   ├── tracking/
+│   │   ├── history/
+│   │   ├── notifications/
+│   │   └── profile/
+│   │
+│   ├── services/
+│   │   ├── api.js
+│   │   ├── authService.js
+│   │   ├── meetingService.js
+│   │   ├── signalingService.js
+│   │   ├── recordingService.js
+│   │   ├── transcriptionService.js
+│   │   ├── requirementService.js
+│   │   └── notificationService.js
+│   │
+│   ├── context/
+│   │   ├── AuthContext.js
+│   │   └── MeetingContext.js
+│   │
+│   └── utils/
+│       ├── validators.js
+│       └── formatDate.js
+│
+├── App.js
+├── app.json
+└── package.json
+
+Adjust the structure if necessary, but keep every module organized.
+
+---
+
+# 28. IMPLEMENTATION RULES
+
+Do not generate only static screens.
+
+Implement real functionality wherever backend services are configured.
+
+For unavailable external services:
+
+- Create a clearly separated integration interface.
+- Explain required credentials and configuration.
+- Provide a demo mode only when necessary.
+- Never pretend that a mock video call is a real WebRTC call.
+- Never pretend that mock transcript text is live speech recognition.
+- Never pretend that a recording has been stored if it has not.
+
+Do not invent API endpoints.
+
+Ensure all screens, services, imports, and navigation are consistent.
+
+Provide complete code files rather than isolated snippets.
+
+---
+
+# 29. DEVELOPMENT PLAN
+
+Implement in phases.
+
+Phase 1:
+Project setup, splash, onboarding, authentication, and navigation.
+
+Phase 2:
+Dashboard, project management, and meeting creation.
+
+Phase 3:
+Invitation link generation and joining workflow.
+
+Phase 4:
+Real WebRTC video calling and signaling.
+
+Phase 5:
+Audio capture and speech-to-text integration.
+
+Phase 6:
+Live transcript display and speaker attribution.
+
+Phase 7:
+Requirement Intelligence Engine integration.
+
+Phase 8:
+Live requirement panel and Interview Agent integration.
+
+Phase 9:
+Recording, meeting summary, and meeting history.
+
+Phase 10:
+Testing, security, UI refinement, and Android build.
+
+For each phase, provide the complete required files and dependencies.
+
+---
+
+# FINAL EXPECTATION
+
+Build OmniBridge Sync as a complete, professional, AI-powered live meeting and requirement intelligence mobile application.
+
+The most important workflow is:
+
+**Generate Meeting Link → Client Joins → Live Video Call → Live Speech-to-Text → Conversational Transcript → Requirement Identification → FR/NFR Classification → Ambiguity Detection → Developer Review → Meeting Summary.**
+
+Use React Native, JavaScript, JSX, and Expo-compatible architecture.
+
+Do not use TypeScript anywhere.
+
+The final result must be a functional application architecture, not just a beautiful UI prototype.

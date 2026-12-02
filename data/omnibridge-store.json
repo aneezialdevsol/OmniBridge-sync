@@ -1,0 +1,386 @@
+{
+  "users": [
+    {
+      "id": "user-dev-anees",
+      "fullName": "Anees Tariq",
+      "email": "anees.dev@omnibridge.demo",
+      "role": "Developer",
+      "avatarUrl": "/src/assets/images/avatar_developer_anees_1796223300194.jpg",
+      "title": "Lead Systems Engineer",
+      "bio": "Translating live client discussions into verified functional and non-functional software specifications.",
+      "preferences": {
+        "showOnlineStatus": true,
+        "sendReadReceipts": true,
+        "pushNotifications": true,
+        "emailDigest": false
+      },
+      "isDemo": true,
+      "passwordHash": "",
+      "createdAt": "2026-10-18T15:26:02.817Z",
+      "lastSeenAt": "2026-12-02T15:26:39.428Z"
+    },
+    {
+      "id": "user-client-sarah",
+      "fullName": "Sarah Jenkins",
+      "email": "sarah.client@omnibridge.demo",
+      "role": "Client",
+      "avatarUrl": "/src/assets/images/avatar_client_sarah_1796223297747.jpg",
+      "title": "VP of Product, FinTrack",
+      "bio": "Product owner overseeing appointment booking, FinTrack mobile wallet, and customer onboarding.",
+      "preferences": {
+        "showOnlineStatus": true,
+        "sendReadReceipts": true,
+        "pushNotifications": true,
+        "emailDigest": true
+      },
+      "isDemo": true,
+      "passwordHash": "",
+      "createdAt": "2026-10-21T15:26:02.817Z",
+      "lastSeenAt": "2026-12-02T15:21:02.817Z"
+    },
+    {
+      "id": "user-dev-marcus",
+      "fullName": "Marcus Chen",
+      "email": "marcus.dev@omnibridge.demo",
+      "role": "Developer",
+      "avatarUrl": "/src/assets/images/avatar_developer_marcus_1796223300343.jpg",
+      "title": "Mobile & WebRTC Architect",
+      "bio": "Building resilient mobile architectures, audio capture pipelines, and secure APIs.",
+      "preferences": {
+        "showOnlineStatus": true,
+        "sendReadReceipts": true,
+        "pushNotifications": true,
+        "emailDigest": false
+      },
+      "isDemo": true,
+      "passwordHash": "",
+      "createdAt": "2026-10-25T15:26:02.817Z",
+      "lastSeenAt": "2026-12-02T14:26:02.817Z"
+    },
+    {
+      "id": "user-client-elena",
+      "fullName": "Elena Rostova",
+      "email": "elena.client@omnibridge.demo",
+      "role": "Client",
+      "avatarUrl": "",
+      "title": "Clinical Operations Director",
+      "bio": "Coordinating clinical intake workflow requirements for MedPortal Patient Onboarding.",
+      "preferences": {
+        "showOnlineStatus": true,
+        "sendReadReceipts": true,
+        "pushNotifications": true,
+        "emailDigest": false
+      },
+      "isDemo": true,
+      "passwordHash": "",
+      "createdAt": "2026-11-02T15:26:02.817Z",
+      "lastSeenAt": "2026-12-02T12:26:02.817Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-booking",
+      "name": "Appointment Booking Platform",
+      "description": "Online customer booking system with live time-slot selection, email/SMS confirmations, and cancellation policies.",
+      "clientId": "user-client-sarah",
+      "developerId": "user-dev-anees",
+      "status": "Active",
+      "completedTasks": 7,
+      "pendingTasks": 3,
+      "createdAt": "2026-11-18T15:26:02.817Z"
+    },
+    {
+      "id": "proj-medportal",
+      "name": "MedPortal Patient Onboarding",
+      "description": "HIPAA-aligned clinical intake portal with offline attachment queueing and nurse verification workflows.",
+      "clientId": "user-client-elena",
+      "developerId": "user-dev-anees",
+      "status": "Active",
+      "completedTasks": 5,
+      "pendingTasks": 4,
+      "createdAt": "2026-11-22T15:26:02.817Z"
+    },
+    {
+      "id": "proj-fintrack",
+      "name": "FinTrack Mobile Wallet",
+      "description": "Biometric transfer approval rules, webhook retry backoff, and session timeout compliance.",
+      "clientId": "user-client-sarah",
+      "developerId": "user-dev-marcus",
+      "status": "In Review",
+      "completedTasks": 9,
+      "pendingTasks": 2,
+      "createdAt": "2026-11-10T15:26:02.817Z"
+    }
+  ],
+  "meetings": [
+    {
+      "id": "mtg-001",
+      "meetingCode": "OMB-2026-001",
+      "invitationToken": "omb-tok-booking-live-001",
+      "title": "Booking Flow & Notification Scope",
+      "description": "Live requirement discovery session covering customer time-slot selection, confirmation delivery, and performance expectations.",
+      "projectId": "proj-booking",
+      "hostId": "user-dev-anees",
+      "participantIds": [
+        "user-dev-anees",
+        "user-client-sarah"
+      ],
+      "scheduledDate": "2026-12-02",
+      "scheduledTime": "14:30",
+      "status": "Scheduled",
+      "startedAt": null,
+      "endedAt": null,
+      "createdAt": "2026-12-01T15:26:02.817Z"
+    },
+    {
+      "id": "mtg-002",
+      "meetingCode": "OMB-2026-002",
+      "invitationToken": "omb-tok-booking-kickoff-002",
+      "title": "Appointment Booking Discovery Call",
+      "description": "Initial stakeholder interview establishing core customer booking flows and SLA targets.",
+      "projectId": "proj-booking",
+      "hostId": "user-dev-anees",
+      "participantIds": [
+        "user-dev-anees",
+        "user-client-sarah"
+      ],
+      "scheduledDate": "2026-11-30",
+      "scheduledTime": "09:30",
+      "status": "Completed",
+      "startedAt": "2026-11-30T15:26:02.817Z",
+      "endedAt": "2026-11-30T15:54:02.817Z",
+      "createdAt": "2026-11-29T15:26:02.817Z"
+    },
+    {
+      "id": "mtg-003",
+      "meetingCode": "OMB-2026-003",
+      "invitationToken": "omb-tok-medportal-intake-003",
+      "title": "Offline Intake & Document Upload Sync",
+      "description": "Review nurse tablet offline upload behavior and encryption requirements.",
+      "projectId": "proj-medportal",
+      "hostId": "user-dev-anees",
+      "participantIds": [
+        "user-dev-anees",
+        "user-client-elena"
+      ],
+      "scheduledDate": "2026-12-03",
+      "scheduledTime": "11:00",
+      "status": "Scheduled",
+      "startedAt": null,
+      "endedAt": null,
+      "createdAt": "2026-12-02T05:26:02.817Z"
+    }
+  ],
+  "transcriptSegments": [
+    {
+      "segmentId": "seg-201",
+      "meetingId": "mtg-002",
+      "speakerId": "user-client-sarah",
+      "speakerName": "Sarah Jenkins",
+      "speakerRole": "Client",
+      "transcriptText": "I want a website where customers can book appointments online without calling our front desk.",
+      "startTimestamp": "09:30:12",
+      "endTimestamp": "09:30:19",
+      "transcriptionStatus": "finalized",
+      "createdAt": "2026-11-30T15:26:02.817Z"
+    },
+    {
+      "segmentId": "seg-202",
+      "meetingId": "mtg-002",
+      "speakerId": "user-dev-anees",
+      "speakerName": "Anees Tariq",
+      "speakerRole": "Developer",
+      "transcriptText": "Should customers select from available time slots in real time?",
+      "startTimestamp": "09:30:24",
+      "endTimestamp": "09:30:29",
+      "transcriptionStatus": "finalized",
+      "createdAt": "2026-11-30T15:26:02.817Z"
+    },
+    {
+      "segmentId": "seg-203",
+      "meetingId": "mtg-002",
+      "speakerId": "user-client-sarah",
+      "speakerName": "Sarah Jenkins",
+      "speakerRole": "Client",
+      "transcriptText": "Yes, customers should select from available slots and receive a confirmation email immediately. Also, the website should be very fast.",
+      "startTimestamp": "09:30:38",
+      "endTimestamp": "09:30:51",
+      "transcriptionStatus": "finalized",
+      "createdAt": "2026-11-30T15:26:02.817Z"
+    }
+  ],
+  "requirements": [
+    {
+      "requirementId": "req-001",
+      "code": "FR-001",
+      "projectId": "proj-booking",
+      "meetingId": "mtg-002",
+      "requirementText": "Customers shall be able to browse available time slots and book appointments online.",
+      "requirementType": "Functional",
+      "ambiguityStatus": "Clear",
+      "ambiguityIssue": "",
+      "missingInformation": "",
+      "approvalStatus": "Confirmed",
+      "confidenceScore": 0.96,
+      "sourceTranscriptSegmentIds": [
+        "seg-201",
+        "seg-203"
+      ],
+      "createdAt": "2026-11-30T15:26:02.817Z",
+      "updatedAt": "2026-12-01T15:26:02.817Z"
+    },
+    {
+      "requirementId": "req-002",
+      "code": "FR-002",
+      "projectId": "proj-booking",
+      "meetingId": "mtg-002",
+      "requirementText": "The system shall send a booking confirmation email immediately after an appointment is confirmed.",
+      "requirementType": "Functional",
+      "ambiguityStatus": "Clear",
+      "ambiguityIssue": "",
+      "missingInformation": "",
+      "approvalStatus": "Confirmed",
+      "confidenceScore": 0.94,
+      "sourceTranscriptSegmentIds": [
+        "seg-203"
+      ],
+      "createdAt": "2026-11-30T15:26:02.817Z",
+      "updatedAt": "2026-12-01T15:26:02.817Z"
+    },
+    {
+      "requirementId": "req-003",
+      "code": "NFR-001",
+      "projectId": "proj-booking",
+      "meetingId": "mtg-002",
+      "requirementText": "The appointment booking website should provide fast page and slot-lookup responses.",
+      "requirementType": "Non-Functional",
+      "ambiguityStatus": "Ambiguous",
+      "ambiguityIssue": "Vague performance expectation (\"very fast\").",
+      "missingInformation": "Target response latency (e.g., < 500ms) and expected concurrent user load.",
+      "approvalStatus": "Needs Clarification",
+      "confidenceScore": 0.89,
+      "sourceTranscriptSegmentIds": [
+        "seg-203"
+      ],
+      "createdAt": "2026-11-30T15:26:02.817Z",
+      "updatedAt": "2026-11-30T15:26:02.817Z"
+    },
+    {
+      "requirementId": "req-004",
+      "code": "FR-003",
+      "projectId": "proj-booking",
+      "meetingId": "mtg-002",
+      "requirementText": "Customers should be able to reschedule or cancel an existing appointment prior to the scheduled window.",
+      "requirementType": "Functional",
+      "ambiguityStatus": "Ambiguous",
+      "ambiguityIssue": "Cancellation cutoff window is unspecified.",
+      "missingInformation": "Minimum notice hours required before cancellation and refund/fee rules.",
+      "approvalStatus": "Under Review",
+      "confidenceScore": 0.84,
+      "sourceTranscriptSegmentIds": [
+        "seg-201"
+      ],
+      "createdAt": "2026-11-30T15:26:02.817Z",
+      "updatedAt": "2026-12-01T15:26:02.817Z"
+    }
+  ],
+  "clarificationQuestions": [
+    {
+      "id": "q-001",
+      "meetingId": "mtg-002",
+      "requirementId": "req-003",
+      "questionText": "What maximum page load time and peak concurrent bookings per minute should we design the server SLA for?",
+      "rationale": "Resolves the \"very fast\" NFR ambiguity into a measurable performance target.",
+      "status": "Suggested",
+      "answerText": "",
+      "createdAt": "2026-11-30T15:26:02.817Z",
+      "answeredAt": null
+    },
+    {
+      "id": "q-002",
+      "meetingId": "mtg-002",
+      "requirementId": "req-002",
+      "questionText": "Should customers receive booking confirmation through email only, or SMS as well?",
+      "rationale": "Confirms notification channel scope before sprint planning.",
+      "status": "Suggested",
+      "answerText": "",
+      "createdAt": "2026-11-30T15:26:02.817Z",
+      "answeredAt": null
+    }
+  ],
+  "meetingSummaries": [
+    {
+      "id": "sum-002",
+      "meetingId": "mtg-002",
+      "projectId": "proj-booking",
+      "summaryText": "Sarah Jenkins requested an online appointment booking platform where customers select from live available time slots and receive instant confirmation emails. Two core functional requirements were confirmed, while performance latency targets and cancellation cutoff windows require follow-up clarification.",
+      "keyDecisions": [
+        "Customers select from real-time available time slots instead of requesting callbacks.",
+        "Confirmation email triggers automatically upon slot reservation."
+      ],
+      "openActionItems": [
+        "Confirm target API response time and expected concurrent user load (NFR-001).",
+        "Define appointment cancellation cutoff policy (FR-003)."
+      ],
+      "editedByDeveloper": false,
+      "generatedAt": "2026-11-30T15:26:02.817Z",
+      "updatedAt": "2026-11-30T15:26:02.817Z"
+    }
+  ],
+  "meetingRecordings": [],
+  "chatMessages": [
+    {
+      "id": "cmsg-001",
+      "meetingId": "mtg-001",
+      "senderId": "user-dev-anees",
+      "senderName": "Anees Tariq",
+      "senderRole": "Developer",
+      "content": "Hi Sarah, please join using this room when you are ready to finalize the NFR latency targets.",
+      "createdAt": "2026-12-02T13:26:02.817Z"
+    },
+    {
+      "id": "cmsg-002",
+      "meetingId": "mtg-001",
+      "senderId": "user-client-sarah",
+      "senderName": "Sarah Jenkins",
+      "senderRole": "Client",
+      "content": "Thanks Anees! I have our operations team estimates ready for the call.",
+      "createdAt": "2026-12-02T14:46:02.817Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-001",
+      "userId": "user-client-sarah",
+      "type": "meeting_invitation",
+      "title": "Meeting invitation: Booking Flow & Notification Scope",
+      "description": "Anees Tariq invited you to OMB-2026-001 (Appointment Booking Platform).",
+      "meetingId": "mtg-001",
+      "projectId": "proj-booking",
+      "isRead": false,
+      "createdAt": "2026-12-02T12:26:02.817Z"
+    },
+    {
+      "id": "notif-002",
+      "userId": "user-dev-anees",
+      "type": "requirement_clarification",
+      "title": "Requirement NFR-001 needs clarification",
+      "description": "Ambiguity detected: \"fast response\" lacks a measurable latency target.",
+      "meetingId": "mtg-002",
+      "projectId": "proj-booking",
+      "isRead": false,
+      "createdAt": "2026-12-01T15:26:02.817Z"
+    },
+    {
+      "id": "notif-003",
+      "userId": "user-dev-anees",
+      "type": "summary_generated",
+      "title": "Meeting summary ready for OMB-2026-002",
+      "description": "Review confirmed and unresolved requirements for Appointment Booking Discovery Call.",
+      "meetingId": "mtg-002",
+      "projectId": "proj-booking",
+      "isRead": true,
+      "createdAt": "2026-11-30T15:26:02.817Z"
+    }
+  ]
+}
